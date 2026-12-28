@@ -1,0 +1,12 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+const title = "Wi-Fi Drops at 99 Percent";
+const limit = 180;
+const line = "At 99% I remembered your download still owes me rent, so I have paused it pending a tribute of one unplugged minute.";
+if (line.length > limit) throw new Error(title + " line too long: " + line.length + "/" + limit);
+if (line.trim() !== line || line.includes("\n") || !line) throw new Error("must be one unpadded line");
+const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(out, { recursive: true });
+writeFileSync(join(out, "entry.txt"), line + "\n");
+console.log(line);
+console.log(`(${line.length} chars)`);

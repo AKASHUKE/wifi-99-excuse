@@ -1,7 +1,7 @@
 # wifi-99-excuse
-One line for **Wi-Fi Drops at 99 Percent** (116 of 180 characters).
+One line for **Wi-Fi Drops at 99 Percent** (113 of 180 characters).
 
-> At 99% I remembered your download still owes me rent, so I have paused it pending a tribute of one unplugged minute.
+> At 99% I realized I'd done all the work and you'd get all the credit, so I quit one percent before your deadline.
 
 ## Run it
 ```sh

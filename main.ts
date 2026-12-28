@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 const title = "Wi-Fi Drops at 99 Percent";
 const limit = 180;
-const line = "At 99% I remembered your download still owes me rent, so I have paused it pending a tribute of one unplugged minute.";
+const line = "At 99% I realized I'd done all the work and you'd get all the credit, so I quit one percent before your deadline.";
 if (line.length > limit) throw new Error(title + " line too long: " + line.length + "/" + limit);
 if (line.trim() !== line || line.includes("\n") || !line) throw new Error("must be one unpadded line");
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
